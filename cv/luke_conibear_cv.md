@@ -10,7 +10,7 @@ UK
 
 ## Overview
 
-Systems engineer running physics and AI weather models in production.
+Software engineer running physics and AI weather models in production.
 
 ## Experience
 
