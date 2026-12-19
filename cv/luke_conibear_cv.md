@@ -20,7 +20,8 @@ Systems engineer running physics and AI weather models in production.
 - Primary technical contributor to a department-wide cloud-efficiency initiative that reduced spend by 25% in 2025, through scientific-data compression, capacity optimisation, scale-to-zero, rightsizing, data transfer reduction, and revised data retention policies.
 - Identified recurring Severity-1 failure modes and led preventive engineering work associated with a 35% reduction in MTTR from 2024 to 2025.
 - Partnered with central DevOps to implement department-level security controls, including least-privilege infrastructure rightsizing and dependency management.
-- Maintain an event-driven distributed system (Go) coordinating multi-cloud weather-data pipelines across AWS, Azure, and GCP, using PostgreSQL-backed dependency tracking.
+- Maintain an event-driven orchestrator (Go) coordinating multi-cloud weather-data pipelines across AWS, Azure, and GCP, using PostgreSQL-backed dependency tracking.
+- Migrated all microservices off the legacy orchestrator onto the new system while keeping production live, then decommissioned the old orchestrator.
 - Led the design and delivery of MLOps infrastructure spanning Azure ML, AWS SageMaker, and GCP Vertex AI.
 - Designed, deployed, and maintained production microservices and data pipelines in Python, Rust, and Go for AI and physics-based forecasting workflows in an asynchronous distributed team ([technical talk](https://youtu.be/eRYOcRVB004?si=4RpDk_J68lM2IjD8)).
 - Led department-wide adoption of AI-assisted engineering workflows across development, code review, skills, and automations.
