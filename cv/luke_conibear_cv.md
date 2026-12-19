@@ -1,8 +1,3 @@
----
-header-includes:
-  - \usepackage{booktabs}
----
-
 \begin{center}
 {\Large \textbf{Luke Conibear}}
 
@@ -15,19 +10,20 @@ UK
 
 ## Overview
 
-Generalist engineer specialising in simplifying complex scientific software systems across software engineering, AI, cloud infrastructure, and atmospheric science.
+Systems engineer running physics and AI weather models in production.
 
 ## Experience
 
 ### Senior Software Engineer, Tomorrow.io, US company - UK (Remote) | 2022--present
 
+- Built an internal knowledge agent that diagnoses production incidents and proposes fixes, and answers questions across codebases, products, and documentation.
 - Primary technical contributor to a department-wide cloud-efficiency initiative that reduced spend by 25% in 2025, through scientific-data compression, capacity optimisation, scale-to-zero, rightsizing, data transfer reduction, and revised data retention policies.
 - Identified recurring Severity-1 failure modes and led preventive engineering work associated with a 35% reduction in MTTR from 2024 to 2025.
-- Designed, deployed, and maintained production microservices and data pipelines in Python, Rust, and Go for ML and physics-based forecasting workflows, operating within a highly asynchronous distributed team ([technical talk](https://youtu.be/eRYOcRVB004?si=4RpDk_J68lM2IjD8)).
-- Led the design and delivery of MLOps infrastructure spanning Azure ML, AWS SageMaker, and GCP Vertex AI.
-- Led simplification and modernisation of legacy forecasting applications, improving reliability, maintainability, and operational resilience.
-- Led department-wide adoption of AI-assisted engineering practices including development, code review, skills, automations, and a knowledge agent.
+- Partnered with central DevOps to implement department-level security controls, including least-privilege infrastructure rightsizing and dependency management.
 - Maintain an event-driven distributed system (Go) coordinating multi-cloud weather-data pipelines across AWS, Azure, and GCP, using PostgreSQL-backed dependency tracking.
+- Led the design and delivery of MLOps infrastructure spanning Azure ML, AWS SageMaker, and GCP Vertex AI.
+- Designed, deployed, and maintained production microservices and data pipelines in Python, Rust, and Go for AI and physics-based forecasting workflows in an asynchronous distributed team ([technical talk](https://youtu.be/eRYOcRVB004?si=4RpDk_J68lM2IjD8)).
+- Led department-wide adoption of AI-assisted engineering workflows across development, code review, skills, and automations.
 
 ### Research Software Engineer (Machine Learning), University of Leeds, UK (Remote) | 2021--2022
 
@@ -36,7 +32,7 @@ Generalist engineer specialising in simplifying complex scientific software syst
 
 ### Research Fellow, University of Leeds, UK (Remote) | 2018--2021
 
-- Engineered [AI emulators](https://www.lukeconibear.com/atmospheric_science/emulator/) to act as fast proxies for complex atmospheric simulations, distributing training across high-performance compute clusters.
+- Engineered [AI emulators](https://www.lukeconibear.com/archive/atmospheric_science/emulator/) to act as fast proxies for complex atmospheric simulations, distributing training across high-performance compute clusters.
 - Maintained and supported [`WRFotron`](https://github.com/wrfchem-leeds/WRFotron), an open-source automation tool for atmospheric models, managing GitHub releases, [documentation](https://wrfchem-leeds.github.io/WRFotron/index.html), and a community of users.
 
 ## Education
@@ -47,11 +43,11 @@ Generalist engineer specialising in simplifying complex scientific software syst
 
 ## Publications
 
-- Lead-author of [9 academic papers](https://scholar.google.com/citations?hl=en&user=hPSGIOMAAAAJ) (h-index of 21 with 1,600+ citations).
+- Lead-author of [9 academic papers](https://scholar.google.com/citations?hl=en&user=hPSGIOMAAAAJ) (1,500+ citations, h-index 20+).
 
 ## Tools
 
-- **AI-assisted development:** Cursor, Codex.
-- **Languages:** Python (scientific computing and ML), Rust, Go, Bash.
+- **AI-assisted development:** Grok Build, Codex.
+- **Languages:** Python (scientific computing and AI), Rust, Go, Bash.
 - **Cloud:** Azure (Azure ML, AKS, Blob Storage, Event Grid); GCP (Vertex AI, GKE, GCS, Pub/Sub); AWS (SageMaker, S3).
-- **Platform and operations:** GPUs, Kubernetes, Docker, Terraform, Argo CD, GitHub Actions, KEDA, Datadog, PagerDuty, Git (GitHub).
+- **Infrastructure and operations:** GPUs, Kubernetes, Docker, Terraform, Argo CD, GitHub Actions, KEDA, Datadog, PagerDuty, Git (GitHub).
